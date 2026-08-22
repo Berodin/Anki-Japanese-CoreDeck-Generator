@@ -18104,6 +18104,48 @@
     "以外__いがい": {
       "meaning": "außer; abgesehen von; außerhalb von",
       "note": "Wird nach Nomen oder Phrasen verwendet und bedeutet „alles außer X“. Kann ohne これ／それ／あれ stehen."
+    },
+    "みたい__みたい": {
+      "meaning": "wie, ähnlich wie"
+    },
+    "ゆらゆら__ゆらゆら": {
+      "meaning": "schaukelnd, hin und her wiegend"
+    },
+    "宙__ちゅう": {
+      "meaning": "die Luft, in der Schwebe"
+    },
+    "舞う__まう": {
+      "meaning": "tanzen, wirbeln"
+    },
+    "綿毛__わたげ": {
+      "meaning": "Pusteblumenflaum, Wollflaum"
+    },
+    "はなればなれ__はなればなれ": {
+      "meaning": "getrennt (voneinander)"
+    },
+    "囚われる__とらわれる": {
+      "meaning": "gefangen sein, gefangen genommen werden (von)"
+    },
+    "カフェ__カフェ": {
+      "meaning": "Café"
+    },
+    "タバコ__タバコ": {
+      "meaning": "Zigarette, Tabak"
+    },
+    "ドーナツ__ドーナツ": {
+      "meaning": "Donut"
+    },
+    "オープン__オープン": {
+      "meaning": "Eröffnung, offen"
+    },
+    "ねぇ__ねぇ": {
+      "meaning": "he, hör mal"
+    },
+    "あーあ__あーあ": {
+      "meaning": "ach, oh je (seufzend)"
+    },
+    "ないものねだり__ないものねだり": {
+      "meaning": "sich etwas Unerreichbares wünschen"
     }
   },
   "sentence": {
@@ -36112,6 +36154,48 @@
     },
     "以外__いがい__s1": {
       "translation": "Der Zutritt ist für alle außer die Bediensteten verboten."
+    },
+    "みたい__みたい__s1": {
+      "translation": "Du bist ja wie ein Kind."
+    },
+    "ゆらゆら__ゆらゆら__s1": {
+      "translation": "Schaukelnd wird mein Herz vom Wind verweht."
+    },
+    "宙__ちゅう__s1": {
+      "translation": "Unsere Liebe als Paar tanzt hinauf in die Luft."
+    },
+    "舞う__まう__s1": {
+      "translation": "Dein Herz wirbelt hoch hinauf."
+    },
+    "綿毛__わたげ__s1": {
+      "translation": "Es schaukelt wie Pusteblumenflaum."
+    },
+    "はなればなれ__はなればなれ__s1": {
+      "translation": "Dein Herz, weit weg von meinem."
+    },
+    "囚われる__とらわれる__s1": {
+      "translation": "Mein Herz ist gefangen in der Vergangenheit."
+    },
+    "カフェ__カフェ__s1": {
+      "translation": "Der Kellner aus dem Café vorhin ist dein Typ, oder?"
+    },
+    "タバコ__タバコ__s1": {
+      "translation": "Es verbrennt wie eine Zigarette."
+    },
+    "ドーナツ__ドーナツ__s1": {
+      "translation": "Ich hab gehört, der Donutladen dort macht nächste Woche auf."
+    },
+    "オープン__オープン__s1": {
+      "translation": "Ich hab gehört, der Donutladen dort macht nächste Woche auf."
+    },
+    "ねぇ__ねぇ__s1": {
+      "translation": "He, he, hör mal zu!"
+    },
+    "あーあ__あーあ__s1": {
+      "translation": "Ach, dabei wollte ich, dass wir zu zweit hingehen..."
+    },
+    "ないものねだり__ないものねだり__s1": {
+      "translation": "Auch du wünschst dir nur, was du nicht haben kannst."
     }
   }
 }

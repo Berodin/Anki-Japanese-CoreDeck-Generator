@@ -91053,3 +91053,227 @@
       translations:
         en: Entry is forbidden to anyone except the servants.
         de: Der Zutritt ist für alle außer die Bediensteten verboten.
+- word: みたい
+  tags:
+  - ないものねだり
+  readings:
+  - reading: みたい
+    expression_audio: みたい.mp3
+    meaning:
+      en: like, similar to
+      de: wie, ähnlich wie
+    sentences:
+    - sentence: 子供みたいね
+      sentence_kana: こども みたい ね
+      sentence_audio: みたい_sentence.mp3
+      translations:
+        en: You're just like a kid, huh?
+        de: Du bist ja wie ein Kind.
+- word: ゆらゆら
+  tags:
+  - ないものねだり
+  readings:
+  - reading: ゆらゆら
+    expression_audio: ゆらゆら.mp3
+    meaning:
+      en: swaying, wavering
+      de: schaukelnd, hin und her wiegend
+    sentences:
+    - sentence: ゆらゆら僕の心、風に吹かれて
+      sentence_kana: ゆらゆら ぼく の こころ 、 かぜ に ふか れ て
+      sentence_audio: ゆらゆら_sentence.mp3
+      translations:
+        en: Swaying, my heart is blown by the wind.
+        de: Schaukelnd wird mein Herz vom Wind verweht.
+- word: 宙
+  tags:
+  - ないものねだり
+  readings:
+  - reading: ちゅう
+    expression_audio: 宙.mp3
+    meaning:
+      en: the air, midair
+      de: die Luft, in der Schwebe
+    sentences:
+    - sentence: 二人の恋は宙に舞っていく
+      sentence_kana: ふたり の こい は ちゅう に まっ て いく
+      sentence_audio: 宙_sentence.mp3
+      translations:
+        en: Our love as a couple dances up into the air.
+        de: Unsere Liebe als Paar tanzt hinauf in die Luft.
+- word: 舞う
+  tags:
+  - ないものねだり
+  readings:
+  - reading: まう
+    expression_audio: 舞う.mp3
+    meaning:
+      en: to dance, to flutter
+      de: tanzen, wirbeln
+    sentences:
+    - sentence: 君の心、高く舞って
+      sentence_kana: きみ の こころ 、 たかく まっ て
+      sentence_audio: 舞う_sentence.mp3
+      translations:
+        en: Your heart flutters up high.
+        de: Dein Herz wirbelt hoch hinauf.
+- word: 綿毛
+  tags:
+  - ないものねだり
+  readings:
+  - reading: わたげ
+    expression_audio: 綿毛.mp3
+    meaning:
+      en: fluff, down (e.g. dandelion fluff)
+      de: Pusteblumenflaum, Wollflaum
+    sentences:
+    - sentence: 綿毛みたいに揺れてる
+      sentence_kana: わたげ みたい に ゆれ てる
+      sentence_audio: 綿毛_sentence.mp3
+      translations:
+        en: It's swaying like cotton fluff.
+        de: Es schaukelt wie Pusteblumenflaum.
+- word: はなればなれ
+  tags:
+  - ないものねだり
+  readings:
+  - reading: はなればなれ
+    expression_audio: はなればなれ.mp3
+    meaning:
+      en: separated, apart from each other
+      de: getrennt (voneinander)
+    sentences:
+    - sentence: 君の心、はなればなれ
+      sentence_kana: きみ の こころ 、 はなればなれ
+      sentence_audio: はなればなれ_sentence.mp3
+      translations:
+        en: Your heart, far apart from mine.
+        de: Dein Herz, weit weg von meinem.
+- word: 囚われる
+  tags:
+  - ないものねだり
+  readings:
+  - reading: とらわれる
+    expression_audio: 囚われる.mp3
+    meaning:
+      en: to be captured, to be seized (by)
+      de: gefangen sein, gefangen genommen werden (von)
+    sentences:
+    - sentence: 僕の心、過去に囚われ
+      sentence_kana: ぼく の こころ 、 かこ に とらわれ
+      sentence_audio: 囚われる_sentence.mp3
+      translations:
+        en: My heart is captured by the past.
+        de: Mein Herz ist gefangen in der Vergangenheit.
+- word: カフェ
+  tags:
+  - ないものねだり
+  readings:
+  - reading: カフェ
+    expression_audio: カフェ.mp3
+    meaning:
+      en: café
+      de: Café
+    sentences:
+    - sentence: さっきのカフェの店員さんがタイプでしょ?
+      sentence_kana: さっき の かふぇ の てんいん さん が たいぷ でしょ ?
+      sentence_audio: カフェ_sentence.mp3
+      translations:
+        en: That waiter from the café earlier is your type, right?
+        de: Der Kellner aus dem Café vorhin ist dein Typ, oder?
+- word: タバコ
+  tags:
+  - ないものねだり
+  readings:
+  - reading: タバコ
+    expression_audio: タバコ.mp3
+    meaning:
+      en: cigarette, tobacco
+      de: Zigarette, Tabak
+    sentences:
+    - sentence: タバコみたいに燃えてく
+      sentence_kana: たばこ みたい に もえ てく
+      sentence_audio: タバコ_sentence.mp3
+      translations:
+        en: It burns away like a cigarette.
+        de: Es verbrennt wie eine Zigarette.
+- word: ドーナツ
+  tags:
+  - ないものねだり
+  readings:
+  - reading: ドーナツ
+    expression_audio: ドーナツ.mp3
+    meaning:
+      en: donut
+      de: Donut
+    sentences:
+    - sentence: そこのドーナツ屋来週オープンだって
+      sentence_kana: そこ の どーなつ や らいしゅう おーぷん だ って
+      sentence_audio: ドーナツ_sentence.mp3
+      translations:
+        en: I heard that donut shop is opening next week.
+        de: Ich hab gehört, der Donutladen dort macht nächste Woche auf.
+- word: オープン
+  tags:
+  - ないものねだり
+  readings:
+  - reading: オープン
+    expression_audio: オープン.mp3
+    meaning:
+      en: opening, open
+      de: Eröffnung, offen
+    sentences:
+    - sentence: そこのドーナツ屋来週オープンだって
+      sentence_kana: そこ の どーなつ や らいしゅう おーぷん だ って
+      sentence_audio: オープン_sentence.mp3
+      translations:
+        en: I heard that donut shop is opening next week.
+        de: Ich hab gehört, der Donutladen dort macht nächste Woche auf.
+- word: ねぇ
+  tags:
+  - ないものねだり
+  readings:
+  - reading: ねぇ
+    expression_audio: ねぇ.mp3
+    meaning:
+      en: hey (calling for attention)
+      de: he, hör mal
+    sentences:
+    - sentence: ねぇねぇ、聞いてよ
+      sentence_kana: ねぇ ねぇ 、 きい て よ
+      sentence_audio: ねぇ_sentence.mp3
+      translations:
+        en: Hey, hey, listen!
+        de: He, he, hör mal zu!
+- word: あーあ
+  tags:
+  - ないものねだり
+  readings:
+  - reading: あーあ
+    expression_audio: あーあ.mp3
+    meaning:
+      en: ugh, oh well (sigh of regret/disappointment)
+      de: ach, oh je (seufzend)
+    sentences:
+    - sentence: あーあ、2人で行こうと思ってたのに
+      sentence_kana: あーあ 、 2 にん で いこう と おもっ て た の に
+      sentence_audio: あーあ_sentence.mp3
+      translations:
+        en: Ugh, and I was planning for us to go together...
+        de: Ach, dabei wollte ich, dass wir zu zweit hingehen...
+- word: ないものねだり
+  tags:
+  - ないものねだり
+  readings:
+  - reading: ないものねだり
+    expression_audio: ないものねだり.mp3
+    meaning:
+      en: asking for the moon, wishing for what one can't have
+      de: sich etwas Unerreichbares wünschen
+    sentences:
+    - sentence: 君だってないものねだり
+      sentence_kana: きみ だ って ない もの ねだり
+      sentence_audio: ないものねだり_sentence.mp3
+      translations:
+        en: You're also just wishing for something you can't have.
+        de: Auch du wünschst dir nur, was du nicht haben kannst.

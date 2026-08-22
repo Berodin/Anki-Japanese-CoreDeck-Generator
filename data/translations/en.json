@@ -18104,6 +18104,48 @@
     "以外__いがい": {
       "meaning": "except; other than; outside of",
       "note": "Used after nouns or phrases to mean “everything except X”. Can be used without これ／それ／あれ."
+    },
+    "みたい__みたい": {
+      "meaning": "like, similar to"
+    },
+    "ゆらゆら__ゆらゆら": {
+      "meaning": "swaying, wavering"
+    },
+    "宙__ちゅう": {
+      "meaning": "the air, midair"
+    },
+    "舞う__まう": {
+      "meaning": "to dance, to flutter"
+    },
+    "綿毛__わたげ": {
+      "meaning": "fluff, down (e.g. dandelion fluff)"
+    },
+    "はなればなれ__はなればなれ": {
+      "meaning": "separated, apart from each other"
+    },
+    "囚われる__とらわれる": {
+      "meaning": "to be captured, to be seized (by)"
+    },
+    "カフェ__カフェ": {
+      "meaning": "café"
+    },
+    "タバコ__タバコ": {
+      "meaning": "cigarette, tobacco"
+    },
+    "ドーナツ__ドーナツ": {
+      "meaning": "donut"
+    },
+    "オープン__オープン": {
+      "meaning": "opening, open"
+    },
+    "ねぇ__ねぇ": {
+      "meaning": "hey (calling for attention)"
+    },
+    "あーあ__あーあ": {
+      "meaning": "ugh, oh well (sigh of regret/disappointment)"
+    },
+    "ないものねだり__ないものねだり": {
+      "meaning": "asking for the moon, wishing for what one can't have"
     }
   },
   "sentence": {
@@ -36112,6 +36154,48 @@
     },
     "以外__いがい__s1": {
       "translation": "Entry is forbidden to anyone except the servants."
+    },
+    "みたい__みたい__s1": {
+      "translation": "You're just like a kid, huh?"
+    },
+    "ゆらゆら__ゆらゆら__s1": {
+      "translation": "Swaying, my heart is blown by the wind."
+    },
+    "宙__ちゅう__s1": {
+      "translation": "Our love as a couple dances up into the air."
+    },
+    "舞う__まう__s1": {
+      "translation": "Your heart flutters up high."
+    },
+    "綿毛__わたげ__s1": {
+      "translation": "It's swaying like cotton fluff."
+    },
+    "はなればなれ__はなればなれ__s1": {
+      "translation": "Your heart, far apart from mine."
+    },
+    "囚われる__とらわれる__s1": {
+      "translation": "My heart is captured by the past."
+    },
+    "カフェ__カフェ__s1": {
+      "translation": "That waiter from the café earlier is your type, right?"
+    },
+    "タバコ__タバコ__s1": {
+      "translation": "It burns away like a cigarette."
+    },
+    "ドーナツ__ドーナツ__s1": {
+      "translation": "I heard that donut shop is opening next week."
+    },
+    "オープン__オープン__s1": {
+      "translation": "I heard that donut shop is opening next week."
+    },
+    "ねぇ__ねぇ__s1": {
+      "translation": "Hey, hey, listen!"
+    },
+    "あーあ__あーあ__s1": {
+      "translation": "Ugh, and I was planning for us to go together..."
+    },
+    "ないものねだり__ないものねだり__s1": {
+      "translation": "You're also just wishing for something you can't have."
     }
   }
 }
