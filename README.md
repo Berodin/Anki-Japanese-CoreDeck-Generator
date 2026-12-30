@@ -152,6 +152,7 @@ Each item in the `readings` array provides:
 |--------------------|--------------------|------------------------------------------------------------------------------------------------------|
 | `reading_id`       | String             | Stable identifier for this reading.                                                                  |
 | `reading`          | String             | Specific reading for the word.                                                                       |
+| `guid_reading`     | String (optional)  | Previous value of a corrected `reading`. Existing notes are then updated instead of duplicated.      |
 | `expression_audio` | String (optional)  | Filename of the audio for this reading.                                                              |
 | `sentences`        | List of Objects    | Zero or more example sentences (see below) illustrating this reading.                                |
 

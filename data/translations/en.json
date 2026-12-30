@@ -478,10 +478,12 @@
       "meaning": "worthless"
     },
     "くっ付く__くっつく": {
-      "meaning": "to stick"
+      "meaning": "to stick fast, to cling tightly (by itself)",
+      "note": "くっ intensifies 付く: tight, without a gap, colloquial. Counterpart: くっ付ける (someone presses something on)."
     },
     "くっ付ける__くっつける": {
-      "meaning": "to stick"
+      "meaning": "to press (something) tightly against, to put close together",
+      "note": "くっ intensifies 付ける: tight, without a gap, colloquial. Counterpart: くっ付く (something sticks by itself)."
     },
     "くるくる__くるくる": {
       "meaning": "spinning"
@@ -2987,7 +2989,7 @@
       "meaning": "one surface"
     },
     "丁寧__ていねい": {
-      "meaning": "polite"
+      "meaning": "polite; careful, neat"
     },
     "七__なな": {
       "meaning": "seven"
@@ -3395,8 +3397,8 @@
     "丸い__まるい": {
       "meaning": "round"
     },
-    "主__ぬし": {
-      "meaning": "main"
+    "主__おも": {
+      "meaning": "main, chief"
     },
     "主に__おもに": {
       "meaning": "mainly"
@@ -3865,7 +3867,8 @@
       "meaning": "date"
     },
     "付く__つく": {
-      "meaning": "to stick / attach"
+      "meaning": "to be on something, to be attached (dirt, stain, accessory)",
+      "note": "Neutral: something is on something else. Counterpart: 付ける (to attach something)."
     },
     "付ける__つける": {
       "meaning": "to attach / add"
@@ -15347,7 +15350,7 @@
     "許可__きょか": {
       "meaning": "permission"
     },
-    "訳__やく": {
+    "訳__わけ": {
       "meaning": "reason / meaning"
     },
     "訳す__やくす": {
@@ -17970,8 +17973,8 @@
       "note": "Iconic symbol of domestic service; can carry connotations of hierarchy or identity in fiction."
     },
     "いきな__いきな": {
-      "meaning": "stylish / refined / considerate",
-      "note": "Old-fashioned aesthetic term meaning “refined in spirit and manners.” Often used in period settings."
+      "meaning": "stylish, chic, with flair",
+      "note": "Written 粋な in kanji. Urban chic of the Edo period, today also used for thoughtful, elegant gestures: 粋な計らい."
     },
     "やってくる__やってくる": {
       "meaning": "to come / to arrive / to show up",
@@ -17994,7 +17997,7 @@
       "note": "Often used for modesty or reassurance; can express “it's nothing” when downplaying effort."
     },
     "行き届く__いきとどく": {
-      "meaning": "to be attentive / to be thorough / to be well managed",
+      "meaning": "to reach every detail, to leave nothing overlooked (service, care)",
       "note": "Describes care or service that is meticulous and considerate; often used to praise maids or hosts."
     },
     "空色__そらいろ": {
@@ -18030,7 +18033,7 @@
       "note": "隙 refers not only to a physical gap, but very often to a moment of inattention or vulnerability that can be exploited."
     },
     "入念__にゅうねん": {
-      "meaning": "careful; thorough; meticulous",
+      "meaning": "meticulous, with great care (how something is done)",
       "note": "入念 emphasizes careful preparation and attention to detail, often used for professional work or formal tasks."
     },
     "貴族__きぞく": {
@@ -18146,6 +18149,36 @@
     },
     "ないものねだり__ないものねだり": {
       "meaning": "asking for the moon, wishing for what one can't have"
+    },
+    "やる気__やるき": {
+      "meaning": "motivation, drive"
+    },
+    "ちなみに__ちなみに": {
+      "meaning": "by the way, incidentally"
+    },
+    "気味__ぎみ": {
+      "meaning": "slightly, a touch of (suffix)"
+    },
+    "対処__たいしょ": {
+      "meaning": "dealing with, coping with"
+    },
+    "楽観的__らっかんてき": {
+      "meaning": "optimistic"
+    },
+    "怠け者__なまけもの": {
+      "meaning": "lazy person"
+    },
+    "向き合う__むきあう": {
+      "meaning": "to face, to confront (an issue)"
+    },
+    "こだわり__こだわり": {
+      "meaning": "being particular about something, fixation"
+    },
+    "ついつい__ついつい": {
+      "meaning": "unintentionally, without meaning to"
+    },
+    "お尻を叩く__おしりをたたく": {
+      "meaning": "to push someone to do something (lit. to spank)"
     }
   },
   "sentence": {
@@ -18624,10 +18657,10 @@
       "translation": "Stop that meaningless chatter."
     },
     "くっ付く__くっつく__s1": {
-      "translation": "Chewing gum stuck to the sole of my shoe."
+      "translation": "Chewing gum got stuck to the sole of my shoe."
     },
     "くっ付ける__くっつける__s1": {
-      "translation": "He pressed his ear to the wall to listen to the conversation next door."
+      "translation": "He pressed his ear tightly against the wall to listen to the conversation next door."
     },
     "くるくる__くるくる__s1": {
       "translation": "The cat spun around my feet."
@@ -21120,7 +21153,7 @@
       "translation": "Outside was a snowy landscape stretching in all directions."
     },
     "丁寧__ていねい__s1": {
-      "translation": "She always works very politely."
+      "translation": "She always works carefully and neatly."
     },
     "七__なな__s1": {
       "translation": "He is seventeen years old."
@@ -21527,7 +21560,7 @@
     "丸い__まるい__s1": {
       "translation": "The Earth is round."
     },
-    "主__ぬし__s1": {
+    "主__おも__s1": {
       "translation": "Her main job is customer service."
     },
     "主に__おもに__s1": {
@@ -21996,7 +22029,7 @@
       "translation": "I have been dating her for about 4 years."
     },
     "付く__つく__s1": {
-      "translation": "Mud is stuck to the shoes."
+      "translation": "There is mud on the shoes."
     },
     "付ける__つける__s1": {
       "translation": "I added a freebie."
@@ -33461,7 +33494,7 @@
     "許可__きょか__s1": {
       "translation": "I left early with the teacher's permission."
     },
-    "訳__やく__s1": {
+    "訳__わけ__s1": {
       "translation": "That's why I quit my job."
     },
     "訳す__やくす__s1": {
@@ -36048,7 +36081,7 @@
       "translation": "She put on her maid uniform for the first time."
     },
     "いきな__いきな__s1": {
-      "translation": "Everyone admired her graceful manners."
+      "translation": "Everyone admired her stylish manner."
     },
     "やってくる__やってくる__s1": {
       "translation": "The master suddenly showed up."
@@ -36066,7 +36099,7 @@
       "translation": "A task like this can be finished by morning."
     },
     "行き届く__いきとどく__s1": {
-      "translation": "Everyone was impressed by her thoughtful attention to detail."
+      "translation": "Everyone was impressed by her care, which overlooked nothing."
     },
     "空色__そらいろ__s1": {
       "translation": "A sky-blue ribbon swayed in the wind."
@@ -36093,7 +36126,7 @@
       "translation": "The room was arranged perfectly so as to leave no openings."
     },
     "入念__にゅうねん__s1": {
-      "translation": "Her meticulously maintained appearance spoke of many years of experience."
+      "translation": "Her meticulously groomed appearance spoke of many years of experience."
     },
     "貴族__きぞく__s1": {
       "translation": "Strict etiquette is required in noble estates."
@@ -36196,6 +36229,36 @@
     },
     "ないものねだり__ないものねだり__s1": {
       "translation": "You're also just wishing for something you can't have."
+    },
+    "やる気__やるき__s1": {
+      "translation": "I have no motivation at all today."
+    },
+    "ちなみに__ちなみに__s1": {
+      "translation": "By the way, I have two cats."
+    },
+    "気味__ぎみ__s1": {
+      "translation": "I have a slight cold this week."
+    },
+    "対処__たいしょ__s1": {
+      "translation": "This problem needs to be dealt with quickly."
+    },
+    "楽観的__らっかんてき__s1": {
+      "translation": "She is always optimistic and doesn't worry much."
+    },
+    "怠け者__なまけもの__s1": {
+      "translation": "My little brother is lazy and doesn't clean his room."
+    },
+    "向き合う__むきあう__s1": {
+      "translation": "It's not easy to face your own weaknesses."
+    },
+    "こだわり__こだわり__s1": {
+      "translation": "My father is very particular about his coffee."
+    },
+    "ついつい__ついつい__s1": {
+      "translation": "It was so good that I ended up eating too much."
+    },
+    "お尻を叩く__おしりをたたく__s1": {
+      "translation": "I finally started my homework after my mother pushed me to do it."
     }
   }
 }

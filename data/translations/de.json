@@ -478,10 +478,12 @@
       "meaning": "nutzlos"
     },
     "くっ付く__くっつく": {
-      "meaning": "kleben"
+      "meaning": "festkleben, eng aneinanderhaften (von selbst)",
+      "note": "くっ verstärkt 付く: fest und ohne Lücke, umgangssprachlich. Gegenstück: くっ付ける (jemand drückt etwas an)."
     },
     "くっ付ける__くっつける": {
-      "meaning": "anheften"
+      "meaning": "(etwas) fest andrücken, dicht aneinanderlegen",
+      "note": "くっ verstärkt 付ける: fest und ohne Lücke, umgangssprachlich. Gegenstück: くっ付く (etwas klebt von selbst fest)."
     },
     "くるくる__くるくる": {
       "meaning": "drehen"
@@ -2987,7 +2989,7 @@
       "meaning": "ganze Fläche"
     },
     "丁寧__ていねい": {
-      "meaning": "höflich"
+      "meaning": "höflich; sorgfältig, ordentlich"
     },
     "七__なな": {
       "meaning": "sieben"
@@ -3395,8 +3397,8 @@
     "丸い__まるい": {
       "meaning": "rund"
     },
-    "主__ぬし": {
-      "meaning": "Haupt"
+    "主__おも": {
+      "meaning": "Haupt-, wichtigster"
     },
     "主に__おもに": {
       "meaning": "hauptsächlich"
@@ -3865,7 +3867,8 @@
       "meaning": "Ausgehen"
     },
     "付く__つく": {
-      "meaning": "haften / anhaften"
+      "meaning": "dran sein, haften (Schmutz, Fleck, Zubehör)",
+      "note": "Neutral: Etwas ist an etwas dran. Gegenstück: 付ける (etwas anbringen)."
     },
     "付ける__つける": {
       "meaning": "anhängen / hinzufügen"
@@ -15347,7 +15350,7 @@
     "許可__きょか": {
       "meaning": "Erlaubnis"
     },
-    "訳__やく": {
+    "訳__わけ": {
       "meaning": "Grund / Bedeutung"
     },
     "訳す__やくす": {
@@ -17970,8 +17973,8 @@
       "note": "Ikonisches Symbol häuslicher Dienstbarkeit; kann in der Literatur Hierarchie oder Identität ausdrücken."
     },
     "いきな__いきな": {
-      "meaning": "geschmackvoll / elegant / aufmerksam",
-      "note": "Altmodischer Ausdruck für geistige und höfische Eleganz; häufig in historischen Kontexten."
+      "meaning": "stilvoll, mit Pfiff",
+      "note": "Mit Kanji: 粋な. Städtischer Chic der Edo-Zeit, heute auch für feinfühlige, elegante Gesten: 粋な計らい."
     },
     "やってくる__やってくる": {
       "meaning": "kommen / ankommen / auftauchen",
@@ -17994,7 +17997,7 @@
       "note": "Wird oft verwendet, um Bescheidenheit auszudrücken („Das ist doch nichts Besonderes“)."
     },
     "行き届く__いきとどく": {
-      "meaning": "aufmerksam sein / gründlich sein / gut gepflegt sein",
+      "meaning": "bis ins Letzte reichen, an alles gedacht sein (Service, Pflege)",
       "note": "Beschreibt sorgfältige, rücksichtsvolle Pflege oder Aufmerksamkeit; häufig als Lob für Dienstpersonal."
     },
     "空色__そらいろ": {
@@ -18030,7 +18033,7 @@
       "note": "隙 bezeichnet nicht nur eine physische Lücke, sondern sehr häufig einen Moment der Unachtsamkeit oder Verwundbarkeit."
     },
     "入念__にゅうねん": {
-      "meaning": "sorgfältig; gründlich; gewissenhaft",
+      "meaning": "akribisch, mit größter Sorgfalt (wie man etwas tut)",
       "note": "入念 betont sorgfältige Vorbereitung und Detailgenauigkeit, häufig im beruflichen oder formellen Kontext."
     },
     "貴族__きぞく": {
@@ -18146,6 +18149,36 @@
     },
     "ないものねだり__ないものねだり": {
       "meaning": "sich etwas Unerreichbares wünschen"
+    },
+    "やる気__やるき": {
+      "meaning": "Motivation, Lust (etwas zu tun)"
+    },
+    "ちなみに__ちなみに": {
+      "meaning": "übrigens, nebenbei bemerkt"
+    },
+    "気味__ぎみ": {
+      "meaning": "leicht, etwas, eine Spur von (Nachsilbe)"
+    },
+    "対処__たいしょ": {
+      "meaning": "Umgang (mit einem Problem), Bewältigung"
+    },
+    "楽観的__らっかんてき": {
+      "meaning": "optimistisch"
+    },
+    "怠け者__なまけもの": {
+      "meaning": "Faulpelz"
+    },
+    "向き合う__むきあう": {
+      "meaning": "sich (einer Sache) stellen, sich gegenüberstehen"
+    },
+    "こだわり__こだわり": {
+      "meaning": "feste Vorstellungen, hoher eigener Anspruch"
+    },
+    "ついつい__ついつい": {
+      "meaning": "unwillkürlich, ohne es zu wollen"
+    },
+    "お尻を叩く__おしりをたたく": {
+      "meaning": "jemanden antreiben, anspornen (wörtlich: auf den Hintern hauen)"
     }
   },
   "sentence": {
@@ -18624,10 +18657,10 @@
       "translation": "Hör mit dem nutzlosen Geplauder auf."
     },
     "くっ付く__くっつく__s1": {
-      "translation": "Ein Kaugummi klebte an meiner Schuhsohle."
+      "translation": "Ein Kaugummi ist an meiner Schuhsohle kleben geblieben."
     },
     "くっ付ける__くっつける__s1": {
-      "translation": "Er drückte sein Ohr an die Wand, um das Gespräch nebenan zu hören."
+      "translation": "Er drückte sein Ohr fest an die Wand, um das Gespräch nebenan zu hören."
     },
     "くるくる__くるくる__s1": {
       "translation": "Die Katze drehte sich um meine Füße."
@@ -21120,7 +21153,7 @@
       "translation": "Draußen war eine Schneelandschaft, die sich in alle Richtungen erstreckte."
     },
     "丁寧__ていねい__s1": {
-      "translation": "Sie arbeitet immer sehr höflich."
+      "translation": "Sie arbeitet immer sorgfältig und ordentlich."
     },
     "七__なな__s1": {
       "translation": "Er ist siebzehn Jahre alt."
@@ -21527,7 +21560,7 @@
     "丸い__まるい__s1": {
       "translation": "Die Erde ist rund."
     },
-    "主__ぬし__s1": {
+    "主__おも__s1": {
       "translation": "Ihre Hauptaufgabe ist der Kundenservice."
     },
     "主に__おもに__s1": {
@@ -21996,7 +22029,7 @@
       "translation": "Ich gehe seit etwa 4 Jahren mit ihr."
     },
     "付く__つく__s1": {
-      "translation": "Schlamm klebt an den Schuhen."
+      "translation": "An den Schuhen ist Schlamm."
     },
     "付ける__つける__s1": {
       "translation": "Ich habe ein Geschenk hinzugefügt."
@@ -33461,7 +33494,7 @@
     "許可__きょか__s1": {
       "translation": "Ich bin mit der Erlaubnis des Lehrers früher gegangen."
     },
-    "訳__やく__s1": {
+    "訳__わけ__s1": {
       "translation": "Deshalb habe ich meinen Job gekündigt."
     },
     "訳す__やくす__s1": {
@@ -36048,7 +36081,7 @@
       "translation": "Sie trug zum ersten Mal ihre Maiddienstkleidung."
     },
     "いきな__いきな__s1": {
-      "translation": "Alle bewunderten ihr elegantes Auftreten."
+      "translation": "Alle bewunderten ihr stilvolles Auftreten."
     },
     "やってくる__やってくる__s1": {
       "translation": "Der Herr tauchte plötzlich auf."
@@ -36066,7 +36099,7 @@
       "translation": "So eine Arbeit ist bis zum Morgen erledigt."
     },
     "行き届く__いきとどく__s1": {
-      "translation": "Alle waren von ihrer aufmerksamen und sorgfältigen Art beeindruckt."
+      "translation": "Alle bewunderten ihre Fürsorge, der nichts entging."
     },
     "空色__そらいろ__s1": {
       "translation": "Ein himmelblaues Band wehte im Wind."
@@ -36093,7 +36126,7 @@
       "translation": "Das Zimmer war perfekt hergerichtet, ohne eine einzige Schwachstelle zu zeigen."
     },
     "入念__にゅうねん__s1": {
-      "translation": "Ihr sorgfältig gepflegtes Erscheinungsbild zeugte von jahrelanger Erfahrung."
+      "translation": "Ihr akribisch zurechtgemachtes Äußeres zeugte von jahrelanger Erfahrung."
     },
     "貴族__きぞく__s1": {
       "translation": "In adeligen Anwesen wird strenge Etikette verlangt."
@@ -36196,6 +36229,36 @@
     },
     "ないものねだり__ないものねだり__s1": {
       "translation": "Auch du wünschst dir nur, was du nicht haben kannst."
+    },
+    "やる気__やるき__s1": {
+      "translation": "Heute kann ich mich überhaupt nicht motivieren."
+    },
+    "ちなみに__ちなみに__s1": {
+      "translation": "Übrigens habe ich zwei Katzen."
+    },
+    "気味__ぎみ__s1": {
+      "translation": "Diese Woche bin ich leicht erkältet."
+    },
+    "対処__たいしょ__s1": {
+      "translation": "Um dieses Problem muss man sich schnell kümmern."
+    },
+    "楽観的__らっかんてき__s1": {
+      "translation": "Sie ist immer optimistisch und macht sich kaum Sorgen."
+    },
+    "怠け者__なまけもの__s1": {
+      "translation": "Mein kleiner Bruder ist ein Faulpelz und putzt sein Zimmer nicht."
+    },
+    "向き合う__むきあう__s1": {
+      "translation": "Es ist nicht einfach, sich den eigenen Schwächen zu stellen."
+    },
+    "こだわり__こだわり__s1": {
+      "translation": "Mein Vater hat bei Kaffee sehr feste Vorstellungen."
+    },
+    "ついつい__ついつい__s1": {
+      "translation": "Es war so lecker, dass ich ungewollt zu viel gegessen habe."
+    },
+    "お尻を叩く__おしりをたたく__s1": {
+      "translation": "Erst als meine Mutter mich antrieb, habe ich endlich mit den Hausaufgaben angefangen."
     }
   }
 }

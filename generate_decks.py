@@ -652,8 +652,10 @@ class NoteFactory:
         # Create the READING NOTE
         # -----------------------------------------------------------------------------
         # Generate a unique GUID for the reading note using a combination of word, reading,
-        # language code, and a string identifier.
-        reading_guid = genanki.guid_for(word_str + reading_str + lang_code + "reading")
+        # language code, and a string identifier. A corrected reading keeps its old value in
+        # "guid_reading": the import then updates the existing note instead of adding another.
+        guid_base = word_str + reading_data.get("guid_reading", reading_str) + lang_code
+        reading_guid = genanki.guid_for(guid_base + "reading")
         # Create the reading note with the reading model.
         # Fields include: word, furigana, meaning, reading, sentences, kana, furigana (if any),
         # sentence translation, audio files (if available), and additional note.
@@ -683,7 +685,7 @@ class NoteFactory:
         # -----------------------------------------------------------------------------
         if expression_audio:
             # Generate a unique GUID for the listening note.
-            listening_guid = genanki.guid_for(word_str + reading_str + lang_code + "listening")
+            listening_guid = genanki.guid_for(guid_base + "listening")
             # Create the listening note using the listening model.
             notes.append(genanki.Note(
                 model=self.listening_model,
@@ -710,7 +712,7 @@ class NoteFactory:
         # -----------------------------------------------------------------------------
         if meaning_for_lang and has_translation:
             # Generate a unique GUID for the translation note.
-            translation_guid = genanki.guid_for(word_str + reading_str + lang_code + "translation")
+            translation_guid = genanki.guid_for(guid_base + "translation")
             # Create the translation note using the translation model.
             notes.append(genanki.Note(
                 model=self.translation_model,

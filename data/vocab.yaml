@@ -2409,30 +2409,36 @@
   - reading: くっつく
     expression_audio: くっ付く.mp3
     meaning:
-      en: to stick
-      de: kleben
+      en: to stick fast, to cling tightly (by itself)
+      de: festkleben, eng aneinanderhaften (von selbst)
+    note:
+      en: 'くっ intensifies 付く: tight, without a gap, colloquial. Counterpart: くっ付ける (someone presses something on).'
+      de: 'くっ verstärkt 付く: fest und ohne Lücke, umgangssprachlich. Gegenstück: くっ付ける (jemand drückt etwas an).'
     sentences:
     - sentence: 靴の底にガムがくっ付いてしまった
-      sentence_kana: くつ の そこ に が むがく っつい て しまっ た
+      sentence_kana: くつ の そこ に ガム が くっつい て しまっ た
       sentence_audio: くっ付く_sentence.mp3
       translations:
-        en: Chewing gum stuck to the sole of my shoe.
-        de: Ein Kaugummi klebte an meiner Schuhsohle.
+        en: Chewing gum got stuck to the sole of my shoe.
+        de: Ein Kaugummi ist an meiner Schuhsohle kleben geblieben.
 - word: くっ付ける
   tags: []
   readings:
   - reading: くっつける
     expression_audio: くっ付ける.mp3
     meaning:
-      en: to stick
-      de: anheften
+      en: to press (something) tightly against, to put close together
+      de: (etwas) fest andrücken, dicht aneinanderlegen
+    note:
+      en: 'くっ intensifies 付ける: tight, without a gap, colloquial. Counterpart: くっ付く (something sticks by itself).'
+      de: 'くっ verstärkt 付ける: fest und ohne Lücke, umgangssprachlich. Gegenstück: くっ付く (etwas klebt von selbst fest).'
     sentences:
     - sentence: 彼は壁に耳をくっ付けて隣の話を聞いていたの
       sentence_kana: かれ は かべ に みみ を くっつけ て となり の はなし を きい て い た の
       sentence_audio: くっ付ける_sentence.mp3
       translations:
-        en: He pressed his ear to the wall to listen to the conversation next door.
-        de: Er drückte sein Ohr an die Wand, um das Gespräch nebenan zu hören.
+        en: He pressed his ear tightly against the wall to listen to the conversation next door.
+        de: Er drückte sein Ohr fest an die Wand, um das Gespräch nebenan zu hören.
 - word: くるくる
   tags: []
   readings:
@@ -15022,15 +15028,15 @@
   - reading: ていねい
     expression_audio: 丁寧.mp3
     meaning:
-      en: polite
-      de: höflich
+      en: polite; careful, neat
+      de: höflich; sorgfältig, ordentlich
     sentences:
     - sentence: 彼女はいつも丁寧に仕事をします
       sentence_kana: かのじょ は いつも ていねい に しごと を し ます
       sentence_audio: 丁寧_sentence.mp3
       translations:
-        en: She always works very politely.
-        de: Sie arbeitet immer sehr höflich.
+        en: She always works carefully and neatly.
+        de: Sie arbeitet immer sorgfältig und ordentlich.
 - word: 七
   tags:
   - Tonari_no_Totoro
@@ -17072,11 +17078,12 @@
 - word: 主
   tags: []
   readings:
-  - reading: ぬし
-    expression_audio: 主.mp3
+  - reading: おも
+    guid_reading: ぬし
+    expression_audio: 主_おも.mp3
     meaning:
-      en: main
-      de: Haupt
+      en: main, chief
+      de: Haupt-, wichtigster
     sentences:
     - sentence: 彼女の主な仕事は接客だよ
       sentence_kana: かのじょ の おもな しごと は せっ きゃく だ よ
@@ -19439,15 +19446,18 @@
   - reading: つく
     expression_audio: 付く.mp3
     meaning:
-      en: to stick / attach
-      de: haften / anhaften
+      en: to be on something, to be attached (dirt, stain, accessory)
+      de: dran sein, haften (Schmutz, Fleck, Zubehör)
+    note:
+      en: 'Neutral: something is on something else. Counterpart: 付ける (to attach something).'
+      de: 'Neutral: Etwas ist an etwas dran. Gegenstück: 付ける (etwas anbringen).'
     sentences:
     - sentence: 靴に泥が付いています
       sentence_kana: くつ に どろ が つい て い ます
       sentence_audio: 付く_sentence.mp3
       translations:
-        en: Mud is stuck to the shoes.
-        de: Schlamm klebt an den Schuhen.
+        en: There is mud on the shoes.
+        de: An den Schuhen ist Schlamm.
 - word: 付ける
   tags: []
   readings:
@@ -77192,8 +77202,9 @@
 - word: 訳
   tags: []
   readings:
-  - reading: やく
-    expression_audio: 訳.mp3
+  - reading: わけ
+    guid_reading: やく
+    expression_audio: 訳_わけ.mp3
     meaning:
       en: reason / meaning
       de: Grund / Bedeutung
@@ -90400,18 +90411,18 @@
   - reading: いきな
     expression_audio: いきな.mp3
     meaning:
-      en: stylish / refined / considerate
-      de: geschmackvoll / elegant / aufmerksam
+      en: stylish, chic, with flair
+      de: stilvoll, mit Pfiff
     note:
-      en: Old-fashioned aesthetic term meaning “refined in spirit and manners.” Often used in period settings.
-      de: Altmodischer Ausdruck für geistige und höfische Eleganz; häufig in historischen Kontexten.
+      en: 'Written 粋な in kanji. Urban chic of the Edo period, today also used for thoughtful, elegant gestures: 粋な計らい.'
+      de: 'Mit Kanji: 粋な. Städtischer Chic der Edo-Zeit, heute auch für feinfühlige, elegante Gesten: 粋な計らい.'
     sentences:
     - sentence: 彼女のいきな振る舞いに皆が感心した。
       sentence_kana: かのじょ の いきな ふるまい に みな が かんしん した。
       sentence_audio: いきな_sentence.mp3
       translations:
-        en: Everyone admired her graceful manners.
-        de: Alle bewunderten ihr elegantes Auftreten.
+        en: Everyone admired her stylish manner.
+        de: Alle bewunderten ihr stilvolles Auftreten.
 - word: やってくる
   tags:
   - メイドなら当然です_万能メイド_濡れ衣かぶって旅に出る
@@ -90514,8 +90525,8 @@
   - reading: いきとどく
     expression_audio: 行き届く.mp3
     meaning:
-      en: to be attentive / to be thorough / to be well managed
-      de: aufmerksam sein / gründlich sein / gut gepflegt sein
+      en: to reach every detail, to leave nothing overlooked (service, care)
+      de: bis ins Letzte reichen, an alles gedacht sein (Service, Pflege)
     note:
       en: Describes care or service that is meticulous and considerate; often used to praise maids or hosts.
       de: Beschreibt sorgfältige, rücksichtsvolle Pflege oder Aufmerksamkeit; häufig als Lob für Dienstpersonal.
@@ -90524,8 +90535,8 @@
       sentence_kana: かのじょ の いきとどいた きくばり に、だれ も が かんたん した。
       sentence_audio: 行き届く_sentence.mp3
       translations:
-        en: Everyone was impressed by her thoughtful attention to detail.
-        de: Alle waren von ihrer aufmerksamen und sorgfältigen Art beeindruckt.
+        en: Everyone was impressed by her care, which overlooked nothing.
+        de: Alle bewunderten ihre Fürsorge, der nichts entging.
 - word: 空色
   tags:
   - メイドなら当然です_万能メイド_濡れ衣かぶって旅に出る
@@ -90685,8 +90696,8 @@
   - reading: にゅうねん
     expression_audio: 入念.mp3
     meaning:
-      en: careful; thorough; meticulous
-      de: sorgfältig; gründlich; gewissenhaft
+      en: meticulous, with great care (how something is done)
+      de: akribisch, mit größter Sorgfalt (wie man etwas tut)
     note:
       en: 入念 emphasizes careful preparation and attention to detail, often used for professional work or formal tasks.
       de: 入念 betont sorgfältige Vorbereitung und Detailgenauigkeit, häufig im beruflichen oder formellen Kontext.
@@ -90695,8 +90706,8 @@
       sentence_kana: にゅうねん に ていれ された みだしなみ は、ながねん の けいけん を ものがたって いた。
       sentence_audio: 入念_sentence.mp3
       translations:
-        en: Her meticulously maintained appearance spoke of many years of experience.
-        de: Ihr sorgfältig gepflegtes Erscheinungsbild zeugte von jahrelanger Erfahrung.
+        en: Her meticulously groomed appearance spoke of many years of experience.
+        de: Ihr akribisch zurechtgemachtes Äußeres zeugte von jahrelanger Erfahrung.
 - word: 貴族
   tags:
   - メイドなら当然です_万能メイド_濡れ衣かぶって旅に出る
@@ -91277,3 +91288,161 @@
       translations:
         en: You're also just wishing for something you can't have.
         de: Auch du wünschst dir nur, was du nicht haben kannst.
+- word: やる気
+  tags:
+  - noun
+  readings:
+  - reading: やるき
+    expression_audio: やる気.mp3
+    meaning:
+      en: motivation, drive
+      de: Motivation, Lust (etwas zu tun)
+    sentences:
+    - sentence: 今日は全然やる気が出ない
+      sentence_kana: きょう は ぜんぜん やるき が でない
+      sentence_audio: やる気_sentence.mp3
+      translations:
+        en: I have no motivation at all today.
+        de: Heute kann ich mich überhaupt nicht motivieren.
+- word: ちなみに
+  tags:
+  - adverb
+  readings:
+  - reading: ちなみに
+    expression_audio: ちなみに.mp3
+    meaning:
+      en: by the way, incidentally
+      de: übrigens, nebenbei bemerkt
+    sentences:
+    - sentence: ちなみに、私は猫を二匹飼っています
+      sentence_kana: ちなみに、 わたし は ねこ を にひき かって います
+      sentence_audio: ちなみに_sentence.mp3
+      translations:
+        en: By the way, I have two cats.
+        de: Übrigens habe ich zwei Katzen.
+- word: 気味
+  tags: []
+  readings:
+  - reading: ぎみ
+    expression_audio: 気味.mp3
+    meaning:
+      en: slightly, a touch of (suffix)
+      de: leicht, etwas, eine Spur von (Nachsilbe)
+    sentences:
+    - sentence: 今週は少し風邪気味です
+      sentence_kana: こんしゅう は すこし かぜぎみ です
+      sentence_audio: 気味_sentence.mp3
+      translations:
+        en: I have a slight cold this week.
+        de: Diese Woche bin ich leicht erkältet.
+- word: 対処
+  tags:
+  - noun
+  readings:
+  - reading: たいしょ
+    expression_audio: 対処.mp3
+    meaning:
+      en: dealing with, coping with
+      de: Umgang (mit einem Problem), Bewältigung
+    sentences:
+    - sentence: この問題には早く対処する必要があります
+      sentence_kana: この もんだい に は はやく たいしょ する ひつよう が あります
+      sentence_audio: 対処_sentence.mp3
+      translations:
+        en: This problem needs to be dealt with quickly.
+        de: Um dieses Problem muss man sich schnell kümmern.
+- word: 楽観的
+  tags: []
+  readings:
+  - reading: らっかんてき
+    expression_audio: 楽観的.mp3
+    meaning:
+      en: optimistic
+      de: optimistisch
+    sentences:
+    - sentence: 彼女はいつも楽観的で、あまり心配しません
+      sentence_kana: かのじょ は いつも らっかんてき で、 あまり しんぱい しません
+      sentence_audio: 楽観的_sentence.mp3
+      translations:
+        en: She is always optimistic and doesn't worry much.
+        de: Sie ist immer optimistisch und macht sich kaum Sorgen.
+- word: 怠け者
+  tags:
+  - noun
+  readings:
+  - reading: なまけもの
+    expression_audio: 怠け者.mp3
+    meaning:
+      en: lazy person
+      de: Faulpelz
+    sentences:
+    - sentence: 弟は怠け者で、部屋の掃除をしません
+      sentence_kana: おとうと は なまけもの で、 へや の そうじ を しません
+      sentence_audio: 怠け者_sentence.mp3
+      translations:
+        en: My little brother is lazy and doesn't clean his room.
+        de: Mein kleiner Bruder ist ein Faulpelz und putzt sein Zimmer nicht.
+- word: 向き合う
+  tags:
+  - verb
+  readings:
+  - reading: むきあう
+    expression_audio: 向き合う.mp3
+    meaning:
+      en: to face, to confront (an issue)
+      de: sich (einer Sache) stellen, sich gegenüberstehen
+    sentences:
+    - sentence: 自分の弱さと向き合うのは簡単ではありません
+      sentence_kana: じぶん の よわさ と むきあう の は かんたん で は ありません
+      sentence_audio: 向き合う_sentence.mp3
+      translations:
+        en: It's not easy to face your own weaknesses.
+        de: Es ist nicht einfach, sich den eigenen Schwächen zu stellen.
+- word: こだわり
+  tags:
+  - noun
+  readings:
+  - reading: こだわり
+    expression_audio: こだわり.mp3
+    meaning:
+      en: being particular about something, fixation
+      de: feste Vorstellungen, hoher eigener Anspruch
+    sentences:
+    - sentence: 父はコーヒーに強いこだわりがあります
+      sentence_kana: ちち は コーヒー に つよい こだわり が あります
+      sentence_audio: こだわり_sentence.mp3
+      translations:
+        en: My father is very particular about his coffee.
+        de: Mein Vater hat bei Kaffee sehr feste Vorstellungen.
+- word: ついつい
+  tags:
+  - adverb
+  readings:
+  - reading: ついつい
+    expression_audio: ついつい.mp3
+    meaning:
+      en: unintentionally, without meaning to
+      de: unwillkürlich, ohne es zu wollen
+    sentences:
+    - sentence: 美味しくて、ついつい食べ過ぎてしまった
+      sentence_kana: おいしくて、 ついつい たべすぎて しまった
+      sentence_audio: ついつい_sentence.mp3
+      translations:
+        en: It was so good that I ended up eating too much.
+        de: Es war so lecker, dass ich ungewollt zu viel gegessen habe.
+- word: お尻を叩く
+  tags:
+  - expression
+  readings:
+  - reading: おしりをたたく
+    expression_audio: お尻を叩く.mp3
+    meaning:
+      en: to push someone to do something (lit. to spank)
+      de: 'jemanden antreiben, anspornen (wörtlich: auf den Hintern hauen)'
+    sentences:
+    - sentence: 母にお尻を叩かれて、やっと宿題を始めた
+      sentence_kana: はは に おしり を たたかれて、 やっと しゅくだい を はじめた
+      sentence_audio: お尻を叩く_sentence.mp3
+      translations:
+        en: I finally started my homework after my mother pushed me to do it.
+        de: Erst als meine Mutter mich antrieb, habe ich endlich mit den Hausaufgaben angefangen.
